@@ -3,7 +3,7 @@ Welcome to the Greyb wiki!
 
 ***
 
-
+**AUTH-SERVICE**
 
 git clone https://github.com/zrombach/Greyb.git
 
@@ -14,6 +14,16 @@ cd Greyb/GREYBOX/auth-service/auth-service.git
 
 
 ./build.sh if permission denied ---> sudo chmod +x build.sh ---> ./build.sh
+
+
+***
+**EASYCERT**
+
+export GOPATH=$HOME/Greyb/GREYBOX/easycert/easycert.git/vendor
+
+go run easycert.go
+
+alias easycert="go run easycert.go"
 
 
 ***
