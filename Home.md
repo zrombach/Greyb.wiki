@@ -23,8 +23,13 @@ export GOPATH=$HOME/Greyb/GREYBOX/easycert/easycert.git/vendor
 
 go run easycert.go
 
+alias preeasycert="cd Greyb/GREYBOX/easycert/easycert.git/src/gitlab.lab24.co/netcraft/easycert"
+
 alias easycert="go run easycert.go"
 
+preeasycert
+
+easycert
 
 ***
 
