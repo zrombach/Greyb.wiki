@@ -29,7 +29,7 @@ alias easycert="go run easycert.go"
 
 preeasycert
 
-easycert
+easycert + command
 
 ***
 
