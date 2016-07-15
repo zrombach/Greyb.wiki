@@ -19,13 +19,15 @@ cd Greyb/GREYBOX/auth-service/auth-service.git
 ***
 **EASYCERT**
 
-export GOPATH=$HOME/Greyb/GREYBOX/easycert/easycert.git/vendor
+alias veneasy="export GOPATH=$HOME/Greyb/GREYBOX/easycert/easycert.git/vendor"
 
 go run easycert.go
 
 alias preeasycert="cd Greyb/GREYBOX/easycert/easycert.git/src/gitlab.lab24.co/netcraft/easycert"
 
 alias easycert="go run easycert.go"
+
+veneasy
 
 preeasycert
 
