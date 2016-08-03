@@ -3,6 +3,11 @@ Welcome to the Greyb wiki!
 
 ***
 
+docker.com -> Get Started with Docker -> Linux -> Follow instructions
+
+
+***
+
 **AUTH-SERVICE**
 
 git clone https://github.com/zrombach/Greyb.git
